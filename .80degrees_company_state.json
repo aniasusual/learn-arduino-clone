@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-29T11:46:53.606Z",
+  "leads": [],
+  "spendLedger": [
+    {
+      "id": "sp_06dcce69e56e",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0042,
+      "tokens": 12455,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:41:53.784Z"
+    },
+    {
+      "id": "sp_f7f1dfbc87b7",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0057,
+      "tokens": 18230,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:42:03.295Z"
+    },
+    {
+      "id": "sp_8bd3512bd0cd",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0073,
+      "tokens": 23963,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:42:29.941Z"
+    },
+    {
+      "id": "sp_c35e15cf0ffe",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0162,
+      "tokens": 50540,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:42:50.179Z"
+    },
+    {
+      "id": "sp_1273e2fc1583",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0029,
+      "tokens": 6741,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:00.617Z"
+    },
+    {
+      "id": "sp_9257bdb332df",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0039,
+      "tokens": 11701,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:01.089Z"
+    },
+    {
+      "id": "sp_dd2215bfadec",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0058,
+      "tokens": 18707,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:07.504Z"
+    },
+    {
+      "id": "sp_4a5eeafc635e",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0035,
+      "tokens": 11225,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:07.535Z"
+    },
+    {
+      "id": "sp_41a8101f829d",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0063,
+      "tokens": 20625,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:13.638Z"
+    },
+    {
+      "id": "sp_1718f5d8d5da",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0085,
+      "tokens": 27735,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:15.260Z"
+    },
+    {
+      "id": "sp_4f295bfe2582",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0068,
+      "tokens": 22574,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:19.693Z"
+    },
+    {
+      "id": "sp_799fcdafdd42",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0023,
+      "tokens": 6415,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:27.903Z"
+    },
+    {
+      "id": "sp_8c013f275f2e",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0077,
+      "tokens": 25440,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:35.007Z"
+    },
+    {
+      "id": "sp_237c64a44b84",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0108,
+      "tokens": 30798,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:36.013Z"
+    },
+    {
+      "id": "sp_25fbb442bdb1",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0028,
+      "tokens": 8068,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:46.397Z"
+    },
+    {
+      "id": "sp_681312c5e9e3",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0031,
+      "tokens": 9660,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:50.217Z"
+    },
+    {
+      "id": "sp_d3b778e2673a",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0058,
+      "tokens": 18618,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:54.576Z"
+    },
+    {
+      "id": "sp_43be30533906",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0049,
+      "tokens": 15775,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:56.931Z"
+    },
+    {
+      "id": "sp_28162f55d125",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0106,
+      "tokens": 35136,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:43:59.778Z"
+    },
+    {
+      "id": "sp_caae8da2832f",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.007,
+      "tokens": 23012,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:02.085Z"
+    },
+    {
+      "id": "sp_9401529e10ba",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0125,
+      "tokens": 41172,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:03.307Z"
+    },
+    {
+      "id": "sp_427453475b80",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0137,
+      "tokens": 45231,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:08.227Z"
+    },
+    {
+      "id": "sp_8800a557ce6a",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0129,
+      "tokens": 42389,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:11.831Z"
+    },
+    {
+      "id": "sp_f2d67a12b4db",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0141,
+      "tokens": 46712,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:14.225Z"
+    },
+    {
+      "id": "sp_9ec65c0bde4a",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0176,
+      "tokens": 58446,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:19.076Z"
+    },
+    {
+      "id": "sp_12e8cfb9bcfa",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0144,
+      "tokens": 47720,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:19.470Z"
+    },
+    {
+      "id": "sp_5ddf7784aa10",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0147,
+      "tokens": 48380,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:24.405Z"
+    },
+    {
+      "id": "sp_d50ea515e4ee",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0133,
+      "tokens": 43705,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:25.530Z"
+    },
+    {
+      "id": "sp_4cb2aa105251",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0149,
+      "tokens": 49384,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:29.964Z"
+    },
+    {
+      "id": "sp_0724ef0d9ad2",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0239,
+      "tokens": 78128,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:34.437Z"
+    },
+    {
+      "id": "sp_12388ffeb3d4",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0156,
+      "tokens": 51355,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:36.983Z"
+    },
+    {
+      "id": "sp_a3e563a37715",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0133,
+      "tokens": 44049,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:38.619Z"
+    },
+    {
+      "id": "sp_785404bbe5d3",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0236,
+      "tokens": 78363,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:40.583Z"
+    },
+    {
+      "id": "sp_e77057e71442",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0159,
+      "tokens": 52265,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:43.866Z"
+    },
+    {
+      "id": "sp_817be01785b3",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.014,
+      "tokens": 45398,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:50.123Z"
+    },
+    {
+      "id": "sp_46c0e76bea14",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0163,
+      "tokens": 53895,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:51.149Z"
+    },
+    {
+      "id": "sp_49bba201ce78",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0167,
+      "tokens": 54894,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:44:59.373Z"
+    },
+    {
+      "id": "sp_045b421ad6d4",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0143,
+      "tokens": 46064,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:01.479Z"
+    },
+    {
+      "id": "sp_d3ef0a94fe5c",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0168,
+      "tokens": 55223,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:05.790Z"
+    },
+    {
+      "id": "sp_0934f592497f",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0141,
+      "tokens": 46400,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:07.700Z"
+    },
+    {
+      "id": "sp_3927e84f92d9",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0164,
+      "tokens": 53886,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:14.573Z"
+    },
+    {
+      "id": "sp_441b82804cac",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0168,
+      "tokens": 55563,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:20.107Z"
+    },
+    {
+      "id": "sp_8ff1c9595df6",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0171,
+      "tokens": 56370,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:27.022Z"
+    },
+    {
+      "id": "sp_0a974a889937",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0301,
+      "tokens": 86247,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:27.651Z"
+    },
+    {
+      "id": "sp_b01e08b1124f",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0172,
+      "tokens": 56653,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:35.039Z"
+    },
+    {
+      "id": "sp_5e23b5d635a8",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0194,
+      "tokens": 64418,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:35.515Z"
+    },
+    {
+      "id": "sp_ea06e1800b48",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0264,
+      "tokens": 86771,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:40.461Z"
+    },
+    {
+      "id": "sp_b947217aca2e",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0175,
+      "tokens": 57499,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:43.536Z"
+    },
+    {
+      "id": "sp_752c622e2b19",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0263,
+      "tokens": 86718,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:45.578Z"
+    },
+    {
+      "id": "sp_bbb91226f9c5",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0024,
+      "tokens": 6704,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:49.699Z"
+    },
+    {
+      "id": "sp_9683a54a0ba7",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0262,
+      "tokens": 86932,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:52.050Z"
+    },
+    {
+      "id": "sp_b2def07118dd",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0177,
+      "tokens": 58162,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:52.239Z"
+    },
+    {
+      "id": "sp_63fa6609dac1",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.005,
+      "tokens": 16493,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:57.882Z"
+    },
+    {
+      "id": "sp_a0eed05d3a69",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0264,
+      "tokens": 87330,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:45:58.574Z"
+    },
+    {
+      "id": "sp_6e61659d3b73",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0053,
+      "tokens": 17331,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:04.543Z"
+    },
+    {
+      "id": "sp_75ceffef2d07",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0266,
+      "tokens": 87946,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:08.153Z"
+    },
+    {
+      "id": "sp_473747b98f2b",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0054,
+      "tokens": 17677,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:12.842Z"
+    },
+    {
+      "id": "sp_e9662d0a5223",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0275,
+      "tokens": 90094,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:21.332Z"
+    },
+    {
+      "id": "sp_76ea483031a5",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0057,
+      "tokens": 18009,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:22.709Z"
+    },
+    {
+      "id": "sp_a45774b27df6",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0266,
+      "tokens": 88375,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:30.532Z"
+    },
+    {
+      "id": "sp_8e9783068bb8",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0278,
+      "tokens": 90832,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:32.230Z"
+    },
+    {
+      "id": "sp_a9b15f9d1397",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0274,
+      "tokens": 91011,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:37.370Z"
+    },
+    {
+      "id": "sp_03664707af83",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0281,
+      "tokens": 91885,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:43.649Z"
+    },
+    {
+      "id": "sp_628afe13c4a9",
+      "date": "2026-11-29",
+      "agent_id": "ops",
+      "category": "llm",
+      "amount_usd": 0.0274,
+      "tokens": 91139,
+      "detail": "llm-proxy:google/gemini-4-argon",
+      "timestamp": "2026-11-29T11:46:53.606Z"
+    }
+  ],
+  "releaseState": {
+    "last_released_commit": "80974f9c",
+    "last_version": "v0.1.0",
+    "last_released_at": "2026-11-29T11:45:40.681Z",
+    "history": [
+      {
+        "version": "v0.1.0",
+        "commit": "80974f9c",
+        "commit_range": "71c4997d..80974f9c",
+        "summary": "Initial v0.1.0 release of Learn Arduino featuring an interactive 3D Arduino Uno circuit simulator, 16 guided beginner lessons, live sketch runner with serial monitor, interactive schematic and part inspector tools, 12-language localization, and Vercel production deployment.",
+        "released_at": "2026-11-29T11:45:40.681Z"
+      }
+    ]
+  },
+  "companyEvents": [
+    {
+      "id": "evt_fe3036bc0eb5",
+      "topic": "release_notes.published",
+      "producer": "changelog",
+      "payload": {
+        "artifact_id": "01a22720-0940-74e3-b3de-1997051735df",
+        "version": "v0.1.0",
+        "commit": "80974f9c",
+        "commit_range": "71c4997d..80974f9c",
+        "summary": "Initial v0.1.0 release of Learn Arduino featuring an interactive 3D Arduino Uno circuit simulator, 16 guided beginner lessons, live sketch runner with serial monitor, interactive schematic and part inspector tools, 12-language localization, and Vercel production deployment.",
+        "features": [
+          "Interactive 3D Arduino Uno stage with pan/rotate/zoom, minimap, live current-flow animation, and 2D circuit schematic overlay",
+          "16 free interactive beginner lessons from blinking an LED to ultrasonic parking sensors, stepper wheels, and OLED smart plant monitors",
+          "Try it yourself live Arduino sketch card with clickable inline parameters, line-by-line execution tracing, and resizable Serial Monitor",
+          "4-tab lesson reference panel (Overview, Pinout, Example, Specifications) and interactive 3D part inspector",
+          "12-language localization (en, es, pt, fr, de, it, tr, id, zh, ja, ko, hi) covering lessons, UI labels, and sketch comments"
+        ],
+        "improvements": [
+          "Sidebar settings for callout labels, current flow, floor grid, idle turntable, buzzer sound, and reduced motion",
+          "Vercel Vite deployment configuration (vercel.json) with Open Graph metadata, JSON-LD schema, and Web App Manifest"
+        ],
+        "fixes": [],
+        "markdown_path": "company/CHANGELOG.md"
+      },
+      "hop_count": 0,
+      "correlation_id": "corr_7776627d82",
+      "subscribers": [
+        "copywriter",
+        "growth"
+      ],
+      "status": "delivered",
+      "created_at": "2026-11-29T11:45:40.683Z"
+    }
+  ]
+}

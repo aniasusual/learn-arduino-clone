@@ -1,0 +1,232 @@
+{
+  "id": "comp_httpslearnarduinoredvercelappiwantyou",
+  "name": "Learn Arduino",
+  "tagline": "Learn Arduino — interactive 3D lessons for beginners",
+  "projectName": "httpslearnarduinoredvercelappiwantyou",
+  "projectPath": "/Users/animeshdhillon/.80degrees/projects/httpslearnarduinoredvercelappiwantyou",
+  "createdAt": "2026-11-22T13:35:48.393Z",
+  "agents": [
+    {
+      "id": "product",
+      "name": "Product, Research & PRD Lead",
+      "role": "Synthesizes market/competitor feature gaps, maintains ICP & brand guidelines, and writes implementation-ready PRDs.",
+      "category": "Product",
+      "department": "product",
+      "parentId": "ops",
+      "initials": "PRD",
+      "color": "#9333EA",
+      "starterPrompts": [
+        "Research competitor gaps and write an implementation-ready PRD for our next core feature",
+        "Define our ICP, buyer personas, and core positioning from our live codebase",
+        "Audit our current onboarding flow and propose high-leverage activation improvements"
+      ],
+      "workflowId": "01a209ab-b036-7a52-aea5-a0b862267b7d",
+      "slug": "product-f8mj7k",
+      "templateKey": "",
+      "isCustom": false
+    },
+    {
+      "id": "finance",
+      "name": "Finance, Billing & Legal Ops Lead",
+      "role": "Monitors Stripe MRR/dunning, tracks LLM/media/cloud unit margins, and audits Terms, Privacy, and subprocessors against code.",
+      "category": "Finance",
+      "department": "finance",
+      "parentId": "ops",
+      "initials": "FIN",
+      "color": "#475569",
+      "starterPrompts": [
+        "Audit our unit economics, pricing tiers, and per-customer LLM/cloud cost margins",
+        "Scan package.json and routes to draft accurate Terms of Service, Privacy Policy, and subprocessor disclosures",
+        "Review Stripe billing readiness, failed-payment dunning, and refund guardrails"
+      ],
+      "workflowId": "01a209ab-b06c-7cf3-b6a2-c4cee7f3554d",
+      "slug": "finance-dlm2bq",
+      "templateKey": "",
+      "isCustom": false
+    },
+    {
+      "id": "creative",
+      "name": "Demo Video & Ad Creative Producer",
+      "role": "Produces product-specific 16:9 & 9:16 demo videos, motion launch clips, LinkedIn/Instagram carousels, thumbnails, and ad creatives.",
+      "category": "Marketing",
+      "department": "growth",
+      "parentId": "growth",
+      "initials": "CR",
+      "color": "#DB2777",
+      "starterPrompts": [
+        "Create a launch video tailored to our product and audience (choose the best format, pacing, and aspect ratio)",
+        "Design a swipeable 4:5 carousel (PNGs + LinkedIn PDF deck) showcasing our core product value",
+        "Produce a multi-angle creative pack (video + social/ad cards) grounded in our live UI and brand tokens"
+      ],
+      "workflowId": "01a209ab-b094-7083-8921-62d6e4d3f69d",
+      "slug": "creative-hll1n9",
+      "templateKey": "",
+      "isCustom": false
+    },
+    {
+      "id": "growth",
+      "name": "Growth, SEO & Ads Lead",
+      "role": "Leads community buyer-intent research, competitor ad teardowns, technical/AI-search SEO (llms.txt), and organic + paid ad campaigns.",
+      "category": "Marketing",
+      "department": "growth",
+      "parentId": "ops",
+      "initials": "GM",
+      "color": "#059669",
+      "starterPrompts": [
+        "Draft an SEO article targeting search queries in our product's problem space",
+        "Research competitor positioning and identify content opportunities",
+        "Design a growth strategy to acquire our first 100 users"
+      ],
+      "workflowId": "68469400-9a4b-5689-8294-361a092fcc97",
+      "slug": "seo-content-agent-68469400",
+      "templateKey": "seo-content-agent",
+      "isCustom": false
+    },
+    {
+      "id": "changelog",
+      "name": "Release Manager",
+      "role": "Transforms git commits into customer-facing release notes and keeps documentation synchronized with shipped code.",
+      "category": "Engineering",
+      "department": "engineering",
+      "parentId": "growth",
+      "initials": "RM",
+      "color": "#0F766E",
+      "starterPrompts": [
+        "Draft user-facing release notes from recent git commits and update company/CHANGELOG.md",
+        "Prepare structured release notes for our latest milestone and check README.md for doc drift",
+        "Audit shipped routes and features against README.md and flag any documentation gaps"
+      ],
+      "workflowId": "6db1d35b-9099-5d7f-ba4b-7acafd7449b4",
+      "slug": "changelog-writer-6db1d35b",
+      "templateKey": "changelog-writer",
+      "isCustom": false
+    },
+    {
+      "id": "copywriter",
+      "name": "Social & Lifecycle Copywriter",
+      "role": "Writes product-grounded posts across X, LinkedIn, Reddit, Product Hunt, YouTube, Instagram, TikTok, Discord, and lifecycle email sequences.",
+      "category": "Marketing",
+      "department": "growth",
+      "parentId": "growth",
+      "initials": "CW",
+      "color": "#D97706",
+      "starterPrompts": [
+        "Draft a launch tweet thread highlighting key capabilities",
+        "Write a LinkedIn announcement showcasing our product launch",
+        "Create a newsletter update highlighting our newest features"
+      ],
+      "workflowId": "9d7242f7-5303-5dc4-b18e-546447ba5da6",
+      "slug": "content-repurposer-9d7242f7",
+      "templateKey": "content-repurposer",
+      "isCustom": false
+    },
+    {
+      "id": "support",
+      "name": "Support & Bug Triage Lead",
+      "role": "Answers customer inquiries from verified source code/docs and escalates reproducible defects to Engineering.",
+      "category": "Support",
+      "department": "support",
+      "parentId": "ops",
+      "initials": "CS",
+      "color": "#7C3AED",
+      "starterPrompts": [
+        "Triage open user feedback and group by urgency",
+        "Draft a helpful technical response to a user reporting an issue",
+        "Generate an FAQ section from recurring user questions"
+      ],
+      "workflowId": "d266c1f9-4fb1-5d40-8160-2cb6c2c1fed1",
+      "slug": "support-reply-drafter-d266c1f9",
+      "templateKey": "support-reply-drafter",
+      "isCustom": false
+    },
+    {
+      "id": "ops",
+      "name": "Chief of Staff",
+      "role": "Tracks company OKRs, orchestrates all 6 department leads, and compiles high-signal executive briefings.",
+      "category": "Operations",
+      "department": "hq",
+      "parentId": "founder",
+      "initials": "COS",
+      "color": "#1E3A8A",
+      "starterPrompts": [
+        "Summarize current company status and upcoming milestones",
+        "Compile this week's executive brief from recent progress",
+        "Coordinate next steps between marketing, sales, and engineering"
+      ],
+      "workflowId": "dd936653-d8f6-5db1-b719-9fb3d90bd5b7",
+      "slug": "weekly-report-dd936653",
+      "templateKey": "weekly-report",
+      "isCustom": false
+    },
+    {
+      "id": "sales",
+      "name": "Sales, Prospecting & Proposals Lead",
+      "role": "Builds ICP prospect lists, drafts signal-based 1:1 outreach, prepares pre-call briefs, and creates custom deal proposals.",
+      "category": "Sales",
+      "department": "sales",
+      "parentId": "ops",
+      "initials": "SO",
+      "color": "#B45309",
+      "starterPrompts": [
+        "Define our Ideal Customer Profile (ICP) and buyer personas",
+        "Draft a 3-step cold email outreach sequence for founders",
+        "Identify the top value triggers for our target customers"
+      ],
+      "workflowId": "de1a039a-35b1-52c9-a468-cbf5eb0d765c",
+      "slug": "outbound-prospecting-de1a039a",
+      "templateKey": "outbound-prospecting",
+      "isCustom": false
+    },
+    {
+      "id": "qa",
+      "name": "QA, E2E & Security Reviewer",
+      "role": "Audits diffs and live previews in one pass for regressions, broken access control, secrets leaks, OWASP flaws, and missing tests.",
+      "category": "Engineering",
+      "department": "engineering",
+      "parentId": "ops",
+      "initials": "QA",
+      "color": "#2563EB",
+      "starterPrompts": [
+        "Review our latest code changes for potential regressions",
+        "Check our changed files for edge cases or missing tests",
+        "Analyze the diff of our recent commits for performance bottlenecks"
+      ],
+      "workflowId": "e8096f8b-0011-56c7-b7dc-26dfd7126ac2",
+      "slug": "pr-reviewer-e8096f8b",
+      "templateKey": "pr-reviewer",
+      "isCustom": false
+    }
+  ],
+  "templateAgents": [
+    "product",
+    "finance",
+    "creative",
+    "growth",
+    "changelog",
+    "copywriter",
+    "support",
+    "ops",
+    "sales",
+    "qa"
+  ],
+  "agentaUrl": "http://localhost/m/w/01a20784-8e78-7431-8d57-fa7dbbaa738d/p/01a209ab-9e59-71b2-b15d-ff313125fa9a/agents",
+  "status": "active",
+  "seeded": true,
+  "agentaProjectId": "01a209ab-9e59-71b2-b15d-ff313125fa9a",
+  "agentaWorkspaceId": "01a20784-8e78-7431-8d57-fa7dbbaa738d",
+  "agentaUserId": "01a20784-8e6f-72c2-8052-e2eb6474771f",
+  "agentaApiKey": "USYSlKRo.8b8f26ac86301d18f6ce0064917e5511f1cd32e58aa794969abf5804a0821ca6",
+  "seededBaselineIds": [
+    "copywriter",
+    "ops",
+    "growth",
+    "changelog",
+    "qa",
+    "sales",
+    "support",
+    "product",
+    "creative",
+    "finance"
+  ],
+  "defaultModel": "google/gemini-4-argon"
+}
