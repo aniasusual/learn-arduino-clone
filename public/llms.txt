@@ -1,0 +1,56 @@
+# Learn Arduino
+
+> Learn Arduino on an interactive 3D board in your browser: wire LEDs, buttons, sensors, motors and servos on a 3D Arduino Uno (ATmega328P) and breadboard, run real C++ code with a live 9600-baud Serial Monitor, toggle live current flow (F) and synchronized 2D circuit schematics (C), and master 16 free beginner lessons across 12 languages. Zero hardware, zero login, 100% free.
+
+- Live Application: https://learn-arduino-red.vercel.app/
+- Release Version: v0.1.0
+- Pricing: $0.00 USD (All 16 interactive 3D lessons accessible for free without an account or paywall)
+- Platform Requirements: Runs in any modern desktop or mobile browser with JavaScript and WebGL enabled
+- Tagline: Explore · Understand · Build
+
+## Core Capabilities
+
+- **Interactive 3D Arduino Uno & Breadboard Stage**: Real-time Three.js WebGL viewport with drag/`WASD` pan, `Q`/`E` orbit rotation, scroll zoom, compass reset (`R`), and a 2D minimap.
+- **Visible Electricity & Synchronized 2D Schematics**:
+  - **Current Flow (`F`)**: Animated current particles moving across jumper wires with live `HIGH` (`5.0V`), `LOW` (`0.0V`), `PWM %`, and analog voltage (`0–1023`) signal badges.
+  - **2D Circuit Schematic (`C`)**: Real-time vector engineering schematic overlay synchronized with 3D pin states and resistor/sensor values.
+  - **3D Part Inspector**: Click any component on the breadboard to change resistance (`220 Ω`, `1 kΩ`, `10 kΩ`), LED colors, sensor thresholds, or test props.
+- **"Try it yourself" Live Arduino C++ Runner & Serial Monitor**:
+  - Authentic Arduino C++ syntax (`pinMode`, `digitalWrite`, `digitalRead`, `analogRead`, `analogWrite`, `pulseIn`, `tone`, `Serial.begin`, `Serial.println`, `<Servo.h>`, `<AccelStepper.h>`, `<Adafruit_SSD1306.h>`).
+  - Clickable inline code parameter pills that sync bidirectionally with the 3D breadboard and Part Inspector.
+  - One-click **Run sketch (`Space`)** with active line-by-line execution tracing, simulated `TX`/`RX` board LEDs, clipboard export for Arduino IDE, and a resizable `9600 baud` **Serial Monitor**.
+- **4-Tab Engineering Reference Panel**: Every lesson includes structured tabs for **Overview**, **Pinout** (color-coded wiring tables), **Example** (code walkthrough), and **Specifications** (electrical ratings).
+
+## Complete 16-Lesson Beginner Curriculum (100% Free)
+
+1. **1. Meet the board** — Arduino Uno R3 & ATmega328P architecture, USB port, DC barrel jack, digital (`D0–D13`), PWM (`~3, 5, 6, 9, 10, 11`), power (`5V, 3.3V, GND`), and analog (`A0–A5`) headers.
+2. **2. Blink an LED** — Digital output (`digitalWrite`), `delay()` timing, LED color swatches, and current-limiting resistors (`220 Ω`, `1 kΩ`, `10 kΩ`) on Pin 13.
+3. **3. Push a button** — Digital input (`digitalRead`) on Pin 2, `10 kΩ` pull-down resistor wiring, and momentary hold vs. debounced toggle logic.
+4. **4. Turn a knob** — `10 kΩ` linear potentiometer on analog input `A0` (`0–1023`) controlling PWM LED brightness on `~D9` (`0–255`).
+5. **5. Mix colours** — Common-cathode RGB LED wired across PWM pins `~9`, `~10`, and `~11` with color presets and custom RGB sliders.
+6. **6. Sense light** — GL5528 photoresistor (LDR) voltage divider on `A0` with an interactive 3D desk lamp prop and automatic night-light threshold.
+7. **7. Read a sensor** — HC-SR04 ultrasonic distance transducer (`TRIG D9`, `ECHO D10`, `pulseIn`) with draggable 3D obstacles (toy car, box, ball, wall).
+8. **8. Make a sound** — Passive piezo buzzer on `D8` playing frequency arrays (`Scale`, `Twinkle`, `Ode to Joy`) via `tone()`.
+9. **9. Mini piano** — 8-key tactile push-button synthesizer on `D2–D9` using internal pull-up resistors (`INPUT_PULLUP`), octave switching (`C4–C5` / `C5–C6`), and Web Audio buzzer output.
+10. **10. Control a motor** — High-current DC motor speed ramping via a TIP120 NPN Darlington transistor on PWM pin `~D6` with flyback protection.
+11. **11. Sense heat** — TMP36 analog temperature sensor on `A0` (`0.5V` at `0°C` + `10mV/°C`) with an interactive 3D hairdryer prop and transistor-switched cooling fan thermostat.
+12. **12. Sweep a servo** — SG90 micro servo motor on `D9` controlled via `<Servo.h>` with configurable sweep angles and step delays.
+13. **13. Spin the wheel** — 28BYJ-48 unipolar stepper motor (`2048 steps/rev`) and ULN2003 driver board (`<AccelStepper.h>`) with push-button prize wheel and coil A–D LEDs.
+14. **14. Smart plant** — Capacitive soil moisture sensor (`A0`) paired with a `0.96"` `128×64` I²C OLED screen (`0x3C`, `<Adafruit_SSD1306.h>`), interactive 3D watering can, and plant mood display.
+15. **15. Feel the force** — FSR 402 force-sensing resistor pad (`A0`) with selectable `50 g`–`500 g` test weights, SG90 servo dial gauge, and high-score piezo bell.
+16. **16. Build a project** — Capstone ultrasonic parking sensor combining the HC-SR04 distance sensor (`D9`/`D10`), a 3-LED traffic light module (`D2–D4`), and a draggable 3D toy car obstacle.
+
+## 12-Language Localized Routes
+
+- English (`en`): https://learn-arduino-red.vercel.app/
+- Español (`es`): https://learn-arduino-red.vercel.app/es/
+- Português (`pt`): https://learn-arduino-red.vercel.app/pt/
+- Français (`fr`): https://learn-arduino-red.vercel.app/fr/
+- Deutsch (`de`): https://learn-arduino-red.vercel.app/de/
+- Italiano (`it`): https://learn-arduino-red.vercel.app/it/
+- Türkçe (`tr`): https://learn-arduino-red.vercel.app/tr/
+- Bahasa Indonesia (`id`): https://learn-arduino-red.vercel.app/id/
+- 简体中文 (`zh-Hans`): https://learn-arduino-red.vercel.app/zh/
+- 日本語 (`ja`): https://learn-arduino-red.vercel.app/ja/
+- 한국어 (`ko`): https://learn-arduino-red.vercel.app/ko/
+- हिन्दी (`hi`): https://learn-arduino-red.vercel.app/hi/
